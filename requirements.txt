@@ -1,0 +1,16 @@
+# Weekplanner - Requirements
+# Deze applicatie gebruikt alleen standaard Python bibliotheken
+# Geen externe dependencies nodig!
+
+# Python versie vereist: 3.7 of hoger
+# De volgende modules worden gebruikt (allemaal standaard in Python):
+# - tkinter (GUI)
+# - json (data opslag)
+# - datetime (datum/tijd functies)
+# - os (bestandssysteem operaties)
+# - typing (type hints)
+
+# Als je tkinter niet hebt geïnstalleerd op Linux:
+# Ubuntu/Debian: sudo apt-get install python3-tk
+# Fedora: sudo dnf install python3-tkinter
+# Arch: sudo pacman -S tk
